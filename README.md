@@ -103,7 +103,7 @@ spec-driven, test-first workflow.
 
 ## License
 
-[FSL-1.1-MIT](LICENSE) © 2026 Jan Kipping
+[FSL-1.1-MIT](LICENSE) © 2026 Jan Kipping · [kipp.ing](https://kipp.ing)
 
 [Fair Source](https://fair.io): the code is public — read it, build it, modify it, run it
 yourself. What the [FSL](https://fsl.software) doesn't allow is offering a competing product
